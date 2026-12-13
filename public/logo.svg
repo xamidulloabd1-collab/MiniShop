@@ -1,0 +1,26 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <rect width="120" height="120" rx="28" fill="#171717"/>
+  
+  <!-- Bag body (M shape) -->
+  <path d="M30 58 L30 88 C30 92 33 95 37 95 L83 95 C87 95 90 92 90 88 L90 58" 
+        fill="#F8F5EF"/>
+  
+  <!-- M letter inside bag -->
+  <path d="M42 78 L42 65 L52 72 L60 62 L68 72 L78 65 L78 78" 
+        stroke="#171717" 
+        stroke-width="3.5" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"
+        fill="none"/>
+  
+  <!-- Bag handle -->
+  <path d="M48 58 C48 48 52 42 60 42 C68 42 72 48 72 58" 
+        stroke="#F8F5EF" 
+        stroke-width="3" 
+        stroke-linecap="round"
+        fill="none"/>
+  
+  <!-- Accent dot (Olive) -->
+  <circle cx="90" cy="35" r="6" fill="#B8C9A3"/>
+</svg>

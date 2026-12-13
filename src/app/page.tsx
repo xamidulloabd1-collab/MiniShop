@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { ArrowRight, ShoppingBag, Palette, BarChart3, Sparkles, Shield, Zap } from 'lucide-react';
 import { useAppStore } from '@/lib/store';
+import { Logo } from '@/components/brand/Logo';
 
 const translations = {
   uz: {
